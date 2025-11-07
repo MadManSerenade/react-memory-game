@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-memory-game/static/css/main.c2d04e6c.css",
+    "main.js": "/react-memory-game/static/js/main.8df15371.js",
+    "index.html": "/react-memory-game/index.html",
+    "main.c2d04e6c.css.map": "/react-memory-game/static/css/main.c2d04e6c.css.map",
+    "main.8df15371.js.map": "/react-memory-game/static/js/main.8df15371.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c2d04e6c.css",
+    "static/js/main.8df15371.js"
+  ]
+}
